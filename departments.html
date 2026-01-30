@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .container{
+     height: 100vh;
+     width: 100%;
+     border:5px solid white;
+     position: relative;
+    }
+    .div1{
+        display: flex;
+        flex-direction: column;
+        width: 170px;
+        padding: 10px;
+        border: 2px dotted grey;
+        background-color: whitesmoke;
+        height: 97vh;
+    }
+    .div1 img{
+        border: 1px dotted black;
+        height: 48px;
+        width: 79px;
+        margin-left: 10px;
+        margin-top: 8px;
+    }
+    .div1 a{
+        font-size: 16px;
+        margin-left: 10px;
+        text-decoration: none;
+    }
+    .div2{
+        position: absolute;
+       top: 0;
+        left:166px;
+        display: flex;
+        border: 2px dotted black;
+        width: 87%;
+    }
+    .div2 img{
+        border: 1px dotted black;
+        height: 60px;
+        width: 80px;
+    }
+    .div2 a{
+        margin-left: 30px;
+        margin-top: 20px;
+        font-size: 23px;
+    }
+    .div2 h1{
+        margin-left: 70px;
+        font-size: 44px;
+    }
+    .fa-solid{
+        font-size: 38px;
+        margin-left: 100px;
+      
+    }
+     .cards{
+        position: absolute;
+        border: 2px dotted black;
+        top: 61px;
+        left: 170px;
+        height: 87vh;
+        width: 86.6%;
+    }
+    .card1{
+        display: flex;
+         flex-wrap: wrap; 
+           justify-content: start; 
+          gap: 50px;
+         padding: 10px 30px; 
+    }
+    .card1 input{
+        height: 30px;
+        width: 210px;
+    }
+    .card1 select {
+        height: 30px;
+        width: 200px;
+    }
+    .buttons{
+        display: flex;
+        gap: 30px;
+       margin-left:180px ;
+       
+    }
+    .buttons button{
+        height: 35px;
+        width: 150px;
+        border-radius: 6px;
+        border: none;
+        background-color: rgb(195, 15, 231);
+        font-size: 20px;
+       
+    }
+    textarea{
+        margin-left: 25px;
+        height: 25vh;
+        width: 95%;
+        background-color: grey;
+        color: white;
+    }
+    footer{
+         margin-left: 350px;
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="div1">  <a href="./firstpage.html">SVGC College
+            <img class="logo" src="./college-logo-removebg-preview.png" alt=""> </a> 
+            <a href="./teachers.html">Teachers 
+            <img src="./female.png" alt=""></a>
+            <a href="./students.html">Students
+            <img src="./student.png" alt=""></a>
+            <a href="./feesdeposite.html">Fees Deposite
+            <img src="./debt.png" alt=""> </a> 
+            <a href="./departments.html">Departments
+            <img src="./department.png" alt=""> </a> 
+            <a href="./dashboard.html">Dashboard
+            <img src="./analysis.png" alt=""></a> 
+            <a href="./firstpage.html">Logout
+            <img src="./logout-removebg-preview.png" alt=""></a> 
+        </div>
+         <div class="div2">
+            <img src="./department.png" alt="">
+            <a href="">Departments</a>
+            <h1>College Management System</h1>
+           <a style="font-size: 25px; margin-top: 10px;" href="./firstpage.html">  <i class="fa-solid fa-circle-xmark fa-10x" style="color: #0040ff;" ></i>Close </a>  
+        </div>
+        <div class="cards"> 
+            <div class="card1">
+                <div><u> <h1>Department Name </h1></u>  <br><input type="text"></div>
+                <div><u><h1>Department Discription</h1></u> <br><textarea style="height: 85px; background-color:white; margin-left: 10px;" name="" id=""></textarea></div>
+                <div><u> <h1>Department Duration </h1></u>  <br><input type="text"></div>
+            </div>  <br><br>
+            <div class="buttons">
+            <button>Save</button>
+            <button>Update</button>
+            <button>Delete</button>
+            <button>Reset</button>
+        </div> <br>
+        <div><u><h1 style="text-align: center; margin-left: -40px;">Departments List</h1></u> <br>
+        <textarea name="" id=""></textarea>
+        </div> <br>
+        <footer><h2>Powered By Microsoft Technology.</h2></footer>
+        </div>
+</body>
+</html>

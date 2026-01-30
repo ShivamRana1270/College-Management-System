@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+<style>
+     *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .container{
+     height: 100vh;
+     width: 100%;
+     border:5px solid white;
+     position: relative;
+    }
+    .div1{
+        display: flex;
+        flex-direction: column;
+        width: 170px;
+        padding: 10px;
+        border: 2px dotted grey;
+        background-color: whitesmoke;
+        height: 97vh;
+    }
+    .div1 img{
+        border: 1px dotted black;
+        height: 49px;
+        width: 79px;
+        margin-left: 10px;
+        margin-top: 7px;
+    }
+    .div1 a{
+        font-size: 16px;
+        margin-left: 10px;
+        text-decoration: none;
+    }
+    .div2{
+        position: absolute;
+       top: 0;
+        left:166px;
+        display: flex;
+        border: 2px dotted black;
+        width: 87%;
+    }
+    .div2 img{
+        border: 1px dotted black;
+        height: 60px;
+        width: 80px;
+    }
+    .div2 a{
+        margin-left: 30px;
+        margin-top: 20px;
+        font-size: 23px;
+    }
+    .div2 h1{
+        margin-left: 90px;
+        font-size: 44px;
+    }
+    .fa-solid{
+        font-size: 38px;
+        margin-left: 100px;
+      
+    }
+    .cards{
+        position: absolute;
+        border: 2px dotted black;
+        top: 61px;
+        left: 170px;
+        height: 87vh;
+        width: 86.6%;
+        display: flex;
+         flex-wrap: wrap;
+          justify-content: start;
+         gap: 10px;
+         padding: 30px 50px;
+    }
+    .card1{
+        height: 200px;
+        width: 200px;
+        border: 2px solid black;
+        background-color: whitesmoke;
+       margin-top: 0px;
+       margin-left: 200px;
+    }
+    .card1 button{
+        height: 40px;
+        width: 100%;
+        font-size: 32px; 
+        color: white;
+        background-color: green;
+    }
+    .card1 img{
+        height: 100px;
+        width: 100px;
+        border: 2px dotted black;
+        margin-top: 8px;
+        margin-left: 45px;
+    }
+    .card1 a{
+        text-decoration: none;
+        font-size: 22px;
+    }
+    footer h1{
+       margin-left: 290px; margin-top: 15px;
+    }
+
+
+    /* responsive */
+
+     /* @media screen and (max-width:768px) {
+        .div1{
+            width: 100px;
+        padding: 5px;
+        border: 2px dotted grey;
+        background-color: whitesmoke;
+        height: max-content;
+        }
+        .div1 img{
+        border: 1px dotted black;
+        height: max-content;
+        width: 100%;
+       margin-left: -5px;
+        margin-top: 7px;
+    }
+       .div2{
+        position: absolute;
+       top: 0;
+        left:100px;
+        display: flex;
+        border: 2px dotted black;
+        width: 100%;
+    
+    }
+    .div2 img{
+        border: 1px dotted black;
+        height: 60px;
+        width: 80px;
+    }
+    .div2 a{
+        margin-left: 15px;
+        margin-top: 20px;
+        font-size: 16px;
+    }
+    .div2 h1{
+        margin-left: 30px;
+        font-size: 14px;
+    }
+     } */
+
+
+
+      /* responsive for 320px */
+/* responsive for 320px */
+/* responsive for 320px */
+@media screen and (max-width: 320px) {
+    .div1 {
+        width: 50px;  /* reduced */
+        padding: 2px;
+        height: max-content;
+    }
+    .div1 img {
+        width: 40px;
+        height: auto;
+        margin-left: -5px;
+    }
+    .div1 a {
+        font-size: 10px;
+        margin-left: 0;
+    }
+
+    .div2 {
+        left: 50px; 
+        width: calc(100% - 50px);
+        padding: 2px;
+    }
+    .div2 img {
+        width: 40px;
+        height: 30px;
+    }
+    .div2 a {
+        font-size: 10px;
+        margin-left: 5px;
+        margin-top: 5px;
+    }
+    .div2 h1 {
+        font-size: 18px;
+        margin-left: 10px;
+    }
+    .fa-solid {
+        font-size: 18px;
+        margin-left: 10px;
+    }
+
+    .cards {
+        top: 80px;
+        left: 50px;
+        width: calc(100% - 50px);
+        padding: 10px;
+        gap: 5px;
+        justify-content: center;
+    }
+    .card1 {
+        width: 100px;
+        height: 120px;
+        margin-left: 0;
+    }
+    .card1 button {
+        font-size: 16px;
+        height: 25px;
+    }
+    .card1 img {
+        width: 50px;
+        height: 50px;
+        margin-left: 20px;
+    }
+    .card1 a {
+        font-size: 12px;
+        text-align: center;
+        
+    }
+    .card1 h4 {
+        font-size: 12px;
+         margin-right:20px
+    }
+
+    footer h1 {
+        font-size: 12px;
+        margin-left: 20px;
+        margin-top: 10px;
+    }
+}
+
+
+</style>
+<body>
+    <div class="container">
+        <div class="div1">  <a href="./firstpage.html">SVGC College
+            <img class="logo" src="./college-logo-removebg-preview.png" alt=""> </a> 
+            <a href="./teachers.html">Teachers 
+            <img src="./female.png" alt=""></a>
+            <a href="./students.html">Students
+            <img src="./student.png" alt=""></a>
+            <a href="./feesdeposite.html">Fees Deposite
+            <img src="./debt.png" alt=""> </a> 
+            <a href="./departments.html">Departments
+            <img src="./department.png" alt=""> </a> 
+            <a href="./dashboard.html">Dashboard
+            <img src="./analysis.png" alt=""></a> 
+            <a href="./firstpage.html">Logout
+            <img src="./logout-removebg-preview.png" alt=""></a> 
+        </div>
+        <div class="div2">
+            <img src="./analysis.png" alt="">
+            <a href="">Dashboard</a>
+            <h1>College Management System</h1>
+           <a style="font-size: 25px; margin-top: 10px;" href="./firstpage.html">  <i class="fa-solid fa-circle-xmark fa-10x" style="color: #0040ff;" ></i>Close </a>  
+        </div>
+        <div class="cards">
+            <div class="card1">
+            <a  href="./students.html"><button >Students</button> <br>
+            <img src="./student.png" alt=""> <br>
+            <h4 style="margin-left: 20px;"> No. Of Students </h4></a>
+            </div>
+            <div class="card1">
+             <a href="./teachers.html"><button>Teachers</button> <br>
+           <img src="./female.png" alt=""><br>
+            <h4  style="margin-left: 20px;">No. Of Teachers </h4></a> 
+            </div> 
+             <div class="card1">
+       <a href="./departments.html"> <button>Departments</button> <br>
+        <img src="./department.png" alt=""> <br>
+       <h4 style="margin-left: 0px;">No. Of Departments </h4></a>
+    </div>
+     <div class="card1">
+       <a href="./feesdeposite.html"> <button>Fees</button> <br>
+        <img src="./debt.png" alt=""> <br>
+         <h4 style="margin-left: 50px;" class="fees"> Total Fees</h4></a>
+    </div> 
+            <footer><h1>Powered By Microsoft Technology.</h1></footer>
+        </div>
+    </div>
+</body>
+</html>
